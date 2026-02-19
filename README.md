@@ -4,7 +4,7 @@
 
 Systematically ablate the components of an E(3)-equivariant GNN to understand what makes various components of an architecture useful or not.
 
-📄 **[Assignment description (PDF)](assignment-02.pdf)** | 🤖 **[AI coding assistants guide](https://github.com/bu-ds595/course-materials-spring26/blob/main/notes/xx-agents.md)**
+📄 **[Assignment description (PDF)](assignment-02.pdf)**
 
 ## Overview
 
@@ -69,7 +69,6 @@ You can push multiple times. Only the final version at the deadline will be grad
 ## Resources
 
 - [Assignment description (PDF)](assignment-02.pdf)
-- [AI coding assistants guide](https://github.com/bu-ds595/course-materials-spring26/blob/main/notes/xx-agents.md)
 - [Lecture notes: Symmetry-Preserving Neural Networks](https://bu-ds595.github.io/course-materials-spring26/notes/04-equivariant-networks.pdf)
 - [Lecture slides: Symmetry-Preserving Neural Networks](https://bu-ds595.github.io/course-materials-spring26/slides/08-equivariance/)
 - [E(n) Equivariant Graph Neural Networks (Satorras et al., 2021)](https://arxiv.org/abs/2102.09844) — the original EGNN paper
